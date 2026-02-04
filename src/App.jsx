@@ -23,7 +23,7 @@ function App() {
     socialHandle: "@spice_route_since_1990",
     // Nutrition
     servingsInfo: "servings per container",
-    servingsInfoAr: "٤٣ حصة لكل عبوة",
+    servingsInfoAr: "حصة لكل عبوة",
     servingSize: "2.3 g (1 tsp)",
     calories: "5",
     totalFat: "0g",
