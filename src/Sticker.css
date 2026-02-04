@@ -1,0 +1,536 @@
+/* Sticker.css -- PIXEL PERFECT EDITION */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500;700;900&display=swap');
+
+:root {
+    --bg-color: #fdfcf5;
+    --ink-dark: #1b1b1b;
+    --ink-secondary: #5c4d42;
+    --brand-green: #37532a;
+    /* Muted organic green */
+    --brand-gold: #c29b40;
+    --border-color: #e0e0e0;
+}
+
+.sticker-wrapper {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.sticker-container {
+    width: 80mm;
+    height: 100mm;
+    background-color: var(--bg-color);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    color: var(--ink-dark);
+    line-height: 1.1;
+    font-family: 'Roboto', Helvetica, Arial, sans-serif;
+    /* Cleaner sans default */
+    border: 1px solid #eee;
+    /* For screen visibility */
+}
+
+/* --- TYPOGRAPHY UTILS --- */
+.font-serif {
+    font-family: 'Times New Roman', serif;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.color-green {
+    color: var(--brand-green);
+}
+
+.rtl {
+    direction: rtl;
+    unicode-bidi: embed;
+    font-family: Tahoma, sans-serif;
+}
+
+/* --- COLUMNS --- */
+.col-left {
+    width: 44%;
+    height: 100%;
+    padding: 3mm 2.5mm;
+    border-right: 0.3mm solid #dcdcdc;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.col-right {
+    width: 56%;
+    height: 100%;
+    padding: 3mm 2.5mm;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: space-between;
+}
+
+/* --- LEFT COLUMN STYLES --- */
+
+/* Brand Header */
+.brand-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2mm;
+    border-bottom: 1px none;
+    /* Removed line, image doesn't show line under logo */
+}
+
+.brand-icon {
+    display: flex;
+    flex-direction: column;
+    margin-right: 1.5mm;
+}
+
+.b-rect {
+    width: 2.5mm;
+    height: 2.5mm;
+    background-color: var(--brand-green);
+}
+
+.b-rect.r1 {
+    margin-bottom: 0.5mm;
+    margin-left: 1.5mm;
+}
+
+/* Staggered top right */
+.b-rect.r2 {
+    margin-right: 1.5mm;
+}
+
+/* Staggered bottom left */
+
+/* CSS Logo recreation if simple blocks don't work, but this approximates the "steps" icon */
+
+.brand-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5mm;
+    line-height: 0.9;
+    color: var(--ink-dark);
+    margin: 0;
+}
+
+/* Content Blocks */
+.content-block {
+    margin-bottom: 2mm;
+}
+
+.title-en {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2mm;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 1mm 0;
+}
+
+.story-text {
+    font-family: 'Times New Roman', serif;
+    font-size: 1.3mm;
+    line-height: 1.2;
+    color: #333;
+    margin: 0;
+}
+
+.tagline-block {
+    margin-top: 1mm;
+}
+
+.tagline-main {
+    font-size: 1.3mm;
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    color: #000;
+}
+
+.tagline-sub {
+    font-size: 1.2mm;
+    margin: 0.5mm 0 0 0;
+    color: #6ba34e;
+    letter-spacing: 0.2mm;
+}
+
+.title-ar {
+    font-size: 2mm;
+    font-weight: 700;
+    margin: 0 0 0.5mm 0;
+}
+
+/* Origin Boxes */
+.origin-container {
+    display: flex;
+    gap: 1mm;
+    margin: 1.5mm 0 2mm 0;
+}
+
+.origin-box {
+    border: 0.2mm solid #999;
+    padding: 0.8mm;
+    flex: 1;
+    text-align: center;
+    background: transparent;
+}
+
+.lbl-sm {
+    font-size: 1.1mm;
+    color: #555;
+    font-weight: 500;
+}
+
+.lbl-bold {
+    font-size: 1.4mm;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Manufacturer */
+.manuf-block {
+    /* Auto margin removed for flex spacing */
+}
+
+.manuf-header {
+    font-size: 1.1mm;
+    color: #777;
+    margin-bottom: 0.5mm;
+    text-transform: uppercase;
+}
+
+.manuf-details {
+    font-size: 1.2mm;
+    line-height: 1.2;
+}
+
+/* FSSAI */
+.fssai-wrapper {
+    margin-bottom: 10mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fssai-logo-img {
+    width: 25mm;
+    height: 8mm;
+    margin-top: 2mm;
+    background: #fff;
+    padding: 0 1mm;
+    border-bottom: 0.3mm solid #f26522;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-blue {
+    color: #23408f;
+}
+
+.f-orange {
+    color: #f26522;
+}
+
+.f-green {
+    color: #43a047;
+}
+
+/* FSSAI green i ? usually blue/grey but using standard colors */
+
+.fssai-no {
+    font-size: 1.5mm;
+    font-weight: 700;
+    color: #333;
+    margin-top: 1mm;
+}
+
+/* --- RIGHT COLUMN STYLES --- */
+.right-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5mm;
+}
+
+.quality-text {
+    font-size: 1.4mm;
+    letter-spacing: 0.5mm;
+    color: #666;
+    margin-top: 1mm;
+    font-weight: 500;
+}
+
+.veg-symbol {
+    width: 3.2mm;
+    height: 3.2mm;
+    border: 0.2mm solid #009900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.v-circle {
+    width: 1.8mm;
+    height: 1.8mm;
+    background-color: #009900;
+    border-radius: 50%;
+}
+
+/* Ingredients */
+.ingredients-strip {
+    background-color: #000;
+    color: #fff;
+    padding: 1.5mm 1mm;
+    margin-bottom: 1.5mm;
+    border-radius: 0;
+}
+
+.ing-en {
+    font-size: 1.3mm;
+    margin-bottom: 0.5mm;
+    font-weight: 500;
+    text-align: center;
+}
+
+.ing-ar {
+    font-size: 1.2mm;
+    text-align: center;
+    direction: rtl;
+    color: #eee;
+}
+
+/* Nutrition Panel */
+.nutrition-panel {
+    border: 0.3mm solid #000;
+    padding: 0.8mm;
+    font-family: 'Helvetica', sans-serif;
+    margin-bottom: 1.5mm;
+}
+
+.nutri-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1.5mm solid #000;
+    margin-bottom: 0.5mm;
+    padding-bottom: 0.5mm;
+}
+
+.n-title {
+    font-size: 2.8mm;
+    font-weight: 900;
+}
+
+.n-title-ar {
+    font-size: 1.6mm;
+    font-weight: 700;
+}
+
+.n-row {
+    font-size: 1.3mm;
+    padding: 0.4mm 0;
+}
+
+.border-b {
+    border-bottom: 0.1mm solid #999;
+}
+
+.border-b-thick {
+    border-bottom: 0.4mm solid #000;
+}
+
+.row-spaced {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: baseline;
+}
+
+.align-end {
+    align-items: flex-end;
+}
+
+.amount-label {
+    font-size: 1.2mm;
+    font-weight: 700;
+}
+
+.cal-label {
+    font-size: 2.5mm;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.cal-val {
+    font-size: 3.2mm;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.ar-cal {
+    font-size: 1.2mm;
+    font-weight: 400;
+    font-family: Tahoma;
+    vertical-align: middle;
+}
+
+.ar-sub {
+    color: #555;
+    font-size: 1.1mm;
+    margin: 0 1mm;
+}
+
+.daily-val-row {
+    text-align: right;
+    font-size: 1.1mm;
+    border-bottom: 0.3mm solid #000;
+    padding: 0.3mm 0;
+}
+
+.indent {
+    margin-left: 1.5mm;
+}
+
+.vit-row {
+    display: flex;
+    gap: 1mm;
+    font-size: 1.1mm;
+    padding-top: 1mm;
+}
+
+/* Net Weight */
+.net-weight-box {
+    border: 0.2mm solid #ccc;
+    padding: 1mm 1.5mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.7mm;
+    background: #fff;
+    margin-bottom: 1.5mm;
+}
+
+/* Barcode */
+.barcode-section {
+    text-align: center;
+    margin-bottom: 1.5mm;
+}
+
+.barcode-bars {
+    height: 5mm;
+    width: 25mm;
+    background: repeating-linear-gradient(90deg, #000 0, #000 0.3mm, transparent 0.3mm, transparent 0.6mm, #000 0.6mm, #000 0.9mm, transparent 0.9mm, transparent 1.1mm);
+    display: inline-block;
+}
+
+.barcode-num {
+    font-family: 'Courier New', monospace;
+    font-size: 1.6mm;
+    font-weight: 700;
+    letter-spacing: 0.8mm;
+    margin-top: 0.5mm;
+}
+
+/* Social */
+.social-section {
+    text-align: center;
+    font-size: 1.2mm;
+    color: #444;
+    margin-bottom: 2mm;
+    display: flex;
+    flex-direction: column;
+}
+
+.social-handle {
+    color: #a96c3d;
+    font-size: 1.3mm;
+    margin-top: 0.2mm;
+}
+
+/* Footer Grid */
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2mm;
+    align-items: center;
+}
+
+.disposal-col {
+    display: flex;
+    align-items: center;
+    gap: 1mm;
+}
+
+.trash-icon {
+    font-size: 2.2mm;
+    color: #555;
+}
+
+.disp-text {
+    font-size: 1mm;
+    color: #555;
+    line-height: 1.1;
+}
+
+.storage-col {
+    text-align: right;
+    font-size: 1.1mm;
+    line-height: 1.2;
+}
+
+/* PKD Box */
+.pkd-box {
+    border: 0.3mm solid #666;
+    /* Increased thickness and contrast */
+    /* Solid light border */
+    border-radius: 0.5mm;
+    padding: 1mm 2mm;
+    background: #fff;
+    margin-bottom: 20mm;
+}
+
+.pkd-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2mm;
+    margin-bottom: 0.8mm;
+    font-weight: 700;
+    color: #000;
+    /* Ensure black text */
+}
+
+.dots {
+    color: #444;
+    /* Darker grey for better visibility */
+    font-weight: 900;
+    /* Thicker weight */
+    letter-spacing: -0.5mm;
+}
+
+.tax-line {
+    text-align: right;
+    font-size: 1mm;
+    color: #444;
+    /* Darker grey */
+    font-weight: 500;
+}
+
+.pkd-val {
+    color: #1a1a1a;
+    font-weight: 700;
+    letter-spacing: 0;
+}
